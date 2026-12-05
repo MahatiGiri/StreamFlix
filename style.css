@@ -1,0 +1,458 @@
+
+    :root{--red:#e50914;--bg:#090a0d;--muted:#b5b5b5}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#fff;font-family:'DM Sans',sans-serif;overflow-x:hidden}
+    .navbar{position:absolute;top:0;left:0;width:100%;z-index:20;padding:17px 3.5%;background:linear-gradient(180deg,rgba(0,0,0,.82),transparent)}
+    .brand{font:700 30px 'Oswald',sans-serif;color:var(--red);letter-spacing:.5px;text-decoration:none}
+    .nav-link{color:#eee!important;font-size:14px;margin:0 8px}
+    .nav-link:hover{color:#fff!important}
+    .nav-icons{display:flex;align-items:center;gap:20px;color:#fff;font-size:21px}
+    .profile{width:29px;height:29px;border-radius:5px;background:var(--red);display:grid;place-items:center;font-size:16px}
+    .hero{height:620px;min-height:540px;position:relative;background:#151515;overflow:hidden}
+    .hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(90deg,#090a0d 0%,rgba(9,10,13,.92) 26%,rgba(9,10,13,.25) 65%,rgba(9,10,13,.08)),linear-gradient(0deg,#090a0d 0%,transparent 44%),url('images/hero-breaking-bad.jpg');background-size:cover;background-position:center 36%;opacity:.98}
+    .hero-copy{position:absolute;z-index:2;left:7.2%;top:29%;max-width:530px}
+    .eyebrow{font-size:12px;letter-spacing:4px;font-weight:700;color:#eee;text-transform:uppercase}
+    .hero h1{font:700 clamp(48px,6vw,78px)/.98 'Oswald',sans-serif;margin:16px 0 18px;letter-spacing:1px}
+    .hero p{font-size:16px;line-height:1.65;color:#e0e0e0;max-width:485px}
+    .hero-buttons{display:flex;gap:12px;margin-top:25px}
+    .btn-play,.btn-more{border:0;border-radius:4px;padding:11px 23px;font-weight:700}
+    .btn-play{background:#fff;color:#111}.btn-more{background:rgba(90,90,90,.75);color:#fff}
+    .slider-dots{position:absolute;z-index:3;left:3.5%;bottom:42px;display:flex;gap:12px}
+    .slider-dots span{width:9px;height:9px;border-radius:50%;background:#777}.slider-dots span:first-child{width:22px;border-radius:8px;background:var(--red)}
+    .catalog{position:relative;z-index:4;margin-top:-2px;padding:0 3.5% 52px}
+    .catalog-section{margin-bottom:28px}
+    .section-title{font-size:23px;font-weight:700;margin:0 0 13px;letter-spacing:-.3px}
+    .poster{height:155px;border-radius:5px;overflow:hidden;background:#191919;transition:transform .22s ease,box-shadow .22s ease;position:relative}
+    .poster:hover{transform:scale(1.055);z-index:5;box-shadow:0 10px 28px rgba(0,0,0,.55)}
+    .poster img{width:100%;height:100%;object-fit:cover;display:block}
+    .poster-info{position:absolute;inset:auto 0 0;padding:32px 11px 9px;background:linear-gradient(transparent,rgba(0,0,0,.88));opacity:0;transition:opacity .2s}
+    .poster:hover .poster-info{opacity:1}
+    .poster-info strong{font-size:13px}.poster-info small{display:block;color:#ddd;font-size:11px}
+    .documentary .poster{height:145px}
+    .match{color:#46d369;font-size:11px;font-weight:700}
+    .footer{border-top:1px solid #292929;padding:25px 3.5%;font-size:12px;color:#777}
+    @media(max-width:767px){
+      .navbar{padding:13px 5%}.brand{font-size:25px}.nav-link{margin:0 2px;font-size:12px}
+      .hero{height:570px;min-height:570px}.hero:before{background-position:60% center;background-image:linear-gradient(90deg,#090a0d 0%,rgba(9,10,13,.8) 45%,rgba(9,10,13,.25)),linear-gradient(0deg,#090a0d 0%,transparent 50%),url('images/hero-breaking-bad.jpg')}
+      .hero-copy{left:6%;right:6%;top:31%}.hero h1{font-size:54px}.hero p{font-size:14px}
+      .catalog{padding:0 5% 38px}.section-title{font-size:20px}.poster{height:125px}.documentary .poster{height:115px}
+    } 
+
+    /* Feature Section Images */
+.inner-container {
+    position: relative;
+}
+
+.inner-container::after {
+    content: "";
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    height: 240px;
+    flex: 1;
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px;
+}
+
+/* Enjoy on your TV */
+body > section:nth-of-type(1) .inner-container::after {
+    background-image: url("images/popular-avatar.jpg");
+}
+
+/* Download your shows */
+body > section:nth-of-type(3) .inner-container::after {
+    background-image: url("images/trending-money-heist.jpg");
+}
+
+
+/* StreamFlix Bootstrap Accordion */
+
+.streamflix-accordion .accordion-item {
+    background: #1d1e23;
+    border: 1px solid #292a30;
+    margin-bottom: 12px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.streamflix-accordion .accordion-button {
+    background: #1d1e23;
+    color: #fff;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 17px;
+    font-weight: 600;
+    padding: 22px 25px;
+    box-shadow: none;
+}
+
+.streamflix-accordion .accordion-button:hover {
+    background: #27282e;
+}
+
+.streamflix-accordion .accordion-button:not(.collapsed) {
+    background: #27282e;
+    color: #fff;
+}
+
+.streamflix-accordion .accordion-button::after {
+    filter: invert(18%) sepia(100%) saturate(6000%)
+            hue-rotate(350deg);
+}
+
+.streamflix-accordion .accordion-body {
+    background: #1d1e23;
+    color: #b5b5b5;
+    font-size: 14px;
+    line-height: 1.8;
+    padding: 20px 25px;
+    border-top: 1px solid #383838;
+}
+
+@media(max-width:767px) {
+    .streamflix-accordion .accordion-button {
+        font-size: 15px;
+        padding: 18px;
+    }
+
+    .streamflix-accordion .accordion-body {
+        font-size: 13px;
+        padding: 16px 18px;
+    }
+}
+
+
+
+/* Download Feature Section */
+
+body > section:last-of-type .inner-container {
+    max-width: 1200px;
+    min-height: 340px;
+    margin: 0 auto;
+    padding: 75px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 65px;
+    border-bottom: 1px solid #292929;
+    position: relative;
+}
+
+body > section:last-of-type .inner-title {
+    flex: 1.2;
+}
+
+body > section:last-of-type .inner-title h1 {
+    font-family: 'Oswald', sans-serif;
+    font-size: clamp(36px, 4.5vw, 52px);
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: .5px;
+    max-width: 480px;
+}
+
+body > section:last-of-type .inner-title h1::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 4px;
+    background: var(--red);
+    margin-top: 22px;
+    border-radius: 5px;
+}
+
+body > section:last-of-type .inner-text {
+    flex: 1;
+    border-left: 2px solid var(--red);
+    padding: 12px 0 12px 25px;
+}
+
+body > section:last-of-type .inner-text p {
+    color: #b5b5b5;
+    font-size: 18px;
+    line-height: 1.9;
+    max-width: 390px;
+    margin: 0;
+}
+
+/* FAQ - Compact Spacing */
+
+.faq {
+    padding: 40px 5%;
+}
+
+.faq .inner-container {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.faq .inner-title {
+    margin-bottom: 25px;
+}
+
+.faq .inner-title h1 {
+    margin-bottom: 0;
+}
+
+.faq .accordion-item {
+    margin-bottom: 8px;
+}
+
+.faq .accordion-button {
+    padding: 15px 20px;
+    font-size: 16px;
+}
+
+.faq .accordion-body {
+    padding: 12px 20px 16px;
+    line-height: 1.6;
+}
+
+.faq .email-form {
+    max-width: 680px;
+    margin: 28px auto 0;
+}
+
+.faq .email-form p {
+    margin-bottom: 14px;
+}
+
+.faq .get-started {
+    gap: 8px;
+}
+
+.faq .get-started input {
+    padding: 12px 15px;
+}
+
+.faq .get-started .btn-lg {
+    padding: 12px 20px;
+}
+
+@media(max-width:767px) {
+    .faq {
+        padding: 32px 4%;
+    }
+
+    .faq .inner-container {
+        padding: 0 5px;
+    }
+
+    .faq .inner-title {
+        margin-bottom: 20px;
+    }
+
+    .faq .accordion-button {
+        padding: 13px 15px;
+        font-size: 14px;
+    }
+
+    .faq .accordion-body {
+        padding: 12px 15px;
+        font-size: 13px;
+    }
+
+    .faq .email-form {
+        margin-top: 22px;
+    }
+}
+
+/* Right-side visual */
+body > section:last-of-type .inner-container::after {
+    content: "";
+    display: block;
+    flex: 1;
+    max-width: 300px;
+    height: 200px;
+    background: url("images/trending-money-heist.jpg") center/cover no-repeat;
+    border-radius: 8px;
+    box-shadow: 0 15px 40px rgba(0,0,0,.5);
+    opacity: .9;
+    transition: transform .3s ease, opacity .3s ease;
+}
+
+body > section:last-of-type .inner-container:hover::after {
+    transform: translateY(-5px);
+    opacity: 1;
+}
+
+/* Mobile Responsive */
+@media(max-width:767px) {
+    body > section:last-of-type .inner-container {
+        min-height: auto;
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+        padding: 55px 6%;
+    }
+
+    body > section:last-of-type .inner-title h1 {
+        font-size: 36px;
+    }
+
+    body > section:last-of-type .inner-title h1::after {
+        margin: 20px auto 0;
+    }
+
+    body > section:last-of-type .inner-text {
+        border-left: none;
+        border-top: 2px solid var(--red);
+        padding: 18px 0 0;
+    }
+
+    body > section:last-of-type .inner-text p {
+        font-size: 15px;
+        margin: auto;
+    }
+
+    body > section:last-of-type .inner-container::after {
+        width: 100%;
+        max-width: 100%;
+        height: 190px;
+    }
+}
+
+
+/* Footer */
+.footer {
+    background: #090a0d;
+    border-top: 1px solid #292929;
+    padding: 45px 7% 20px;
+    color: #999;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+    padding-bottom: 35px;
+}
+
+.footer-brand h2 {
+    color: var(--red);
+    font: 700 30px 'Oswald', sans-serif;
+    margin-bottom: 10px;
+}
+
+.footer-brand p {
+    font-size: 13px;
+}
+
+.footer-links {
+    display: flex;
+    gap: 65px;
+    flex-wrap: wrap;
+}
+
+.footer-links h5 {
+    color: #fff;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.footer-links a {
+    display: block;
+    color: #999;
+    text-decoration: none;
+    font-size: 13px;
+    margin-bottom: 11px;
+}
+
+.footer-links a:hover {
+    color: #fff;
+}
+
+.footer-bottom {
+    border-top: 1px solid #292929;
+    padding-top: 20px;
+    text-align: center;
+    font-size: 11px;
+}
+
+.footer-bottom p {
+    margin-bottom: 7px;
+}
+
+@media(max-width:767px) {
+    .footer-container {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .footer-links {
+        gap: 30px;
+    }
+
+    .footer {
+        padding: 35px 6% 20px;
+    }
+}
+
+
+/* Enjoy on your TV - Casual Style */
+
+body > section:first-of-type .inner-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 65px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 80px;
+    border-bottom: 1px solid #292929;
+}
+
+body > section:first-of-type .inner-title {
+    flex: 1;
+}
+
+body > section:first-of-type .inner-title h1 {
+    font-family: 'Oswald', sans-serif;
+    font-size: clamp(38px, 4.5vw, 54px);
+    font-weight: 600;
+    line-height: 1.15;
+    margin: 0;
+}
+
+body > section:first-of-type .inner-title h1::after {
+    content: "";
+    display: block;
+    width: 48px;
+    height: 3px;
+    background: var(--red);
+    margin-top: 20px;
+}
+
+body > section:first-of-type .inner-text {
+    flex: 1;
+    border: none;
+    padding: 0;
+}
+
+body > section:first-of-type .inner-text p {
+    font-size: 17px;
+    color: #b5b5b5;
+    line-height: 1.9;
+    max-width: 450px;
+    margin: 0;
+}
+
+/* Mobile */
+@media(max-width:767px) {
+    body > section:first-of-type .inner-container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 22px;
+        padding: 50px 6%;
+    }
+
+    body > section:first-of-type .inner-title h1 {
+        font-size: 38px;
+    }
+
+    body > section:first-of-type .inner-text p {
+        font-size: 15px;
+    }
+}

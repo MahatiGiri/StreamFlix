@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StreamFlix | Watch something unforgettable</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <a class="brand" href="#">StreamFlix</a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+  <div class="collapse navbar-collapse" id="mainNav">
+    <ul class="navbar-nav ms-4 me-auto">
+      <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+      <li class="nav-item"><a class="nav-link" href="#trending">TV Shows</a></li>
+      <li class="nav-item"><a class="nav-link" href="#popular">Movies</a></li>
+      <li class="nav-item"><a class="nav-link" href="#documentaries">Documentaries</a></li>
+      <li class="nav-item"><a class="nav-link" href="#mylist">My List</a></li>
+    </ul>
+    <div class="nav-icons"><span aria-label="Search">⌕</span><span aria-label="Notifications">♧</span><span class="profile">☺</span></div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-copy">
+    <div class="eyebrow">StreamFlix Series · Critically Acclaimed</div>
+    <h1>BREAKING<br>BAD</h1>
+    <p>A high school chemistry teacher steps into a dangerous new world. A gripping story of ambition, choices and consequences.</p>
+    <div class="hero-buttons"><button class="btn-play">▶ &nbsp; Play</button><button class="btn-more">ⓘ &nbsp; More Info</button></div>
+  </div>
+  <div class="slider-dots"><span></span><span></span><span></span><span></span><span></span></div>
+</header>
+
+<main class="catalog">
+  <section class="catalog-section" id="trending">
+    <h2 class="section-title">Trending Now</h2>
+    <div class="row g-3">
+      <div class="col-6 col-md-4 col-lg"><article class="poster"><img src="images/trending-the-witcher.jpg" alt="The Witcher"><div class="poster-info"><strong>The Witcher</strong><small><span class="match">98% Match</span> · Fantasy</small></div></article></div>
+      <div class="col-6 col-md-4 col-lg"><article class="poster"><img src="images/trending-stranger-things.jpg" alt="Stranger Things"><div class="poster-info"><strong>Stranger Things</strong><small><span class="match">97% Match</span> · Sci-Fi</small></div></article></div>
+      <div class="col-6 col-md-4 col-lg"><article class="poster"><img src="images/trending-money-heist.jpg" alt="Money Heist"><div class="poster-info"><strong>Money Heist</strong><small><span class="match">96% Match</span> · Thriller</small></div></article></div>
+      <div class="col-6 col-md-4 col-lg"><article class="poster"><img src="images/trending-inception.jpg" alt="Inception"><div class="poster-info"><strong>Inception</strong><small><span class="match">95% Match</span> · Mystery</small></div></article></div>
+      <div class="col-6 col-md-4 col-lg"><article class="poster"><img src="images/trending-the-last-of-us.jpg" alt="The Last of Us"><div class="poster-info"><strong>The Last of Us</strong><small><span class="match">94% Match</span> · Drama</small></div></article></div>
+    </div>
+  </section>
+
+  <section class="catalog-section" id="popular">
+    <h2 class="section-title">Popular on StreamFlix</h2>
+    <div class="row g-3">
+      <div class="col-6 col-md-4 col-lg"><article class="poster"><img src="images/popular-interstellar.jpg" alt="Interstellar"><div class="poster-info"><strong>Interstellar</strong><small>Sci-Fi · 2014</small></div></article></div>
+      <div class="col-6 col-md-4 col-lg"><article class="poster"><img src="images/popular-avatar.jpg" alt="Avatar"><div class="poster-info"><strong>Avatar</strong><small>Adventure · 2009</small></div></article></div>
+      <div class="col-6 col-md-4 col-lg"><article class="poster"><img src="images/popular-dark-knight.jpg" alt="The Dark Knight"><div class="poster-info"><strong>The Dark Knight</strong><small>Action · 2008</small></div></article></div>
+      <div class="col-6 col-md-4 col-lg"><article class="poster"><img src="images/popular-joker.jpg" alt="Joker"><div class="poster-info"><strong>Joker</strong><small>Drama · 2019</small></div></article></div>
+      <div class="col-6 col-md-4 col-lg"><article class="poster"><img src="images/popular-top-gun-maverick.jpg" alt="Top Gun Maverick"><div class="poster-info"><strong>Top Gun: Maverick</strong><small>Action · 2022</small></div></article></div>
+    </div>
+  </section>
+
+  <section class="catalog-section documentary" id="documentaries">
+    <h2 class="section-title">Explore Documentaries</h2>
+    <div class="row g-3">
+      <div class="col-6 col-md"><article class="poster"><img src="images/documentary-our-planet.jpg" alt="Our Planet"><div class="poster-info"><strong>Our Planet</strong><small>Nature · Documentary</small></div></article></div>
+      <div class="col-6 col-md"><article class="poster"><img src="images/documentary-social-dilemma.jpg" alt="The Social Dilemma"><div class="poster-info"><strong>The Social Dilemma</strong><small>Technology · Documentary</small></div></article></div>
+      <div class="col-6 col-md"><article class="poster"><img src="images/documentary-last-dance.jpg" alt="The Last Dance"><div class="poster-info"><strong>The Last Dance</strong><small>Sports · Documentary</small></div></article></div>
+      <div class="col-6 col-md"><article class="poster"><img src="images/documentary-game-changers.jpg" alt="The Game Changers"><div class="poster-info"><strong>The Game Changers</strong><small>Sport · Documentary</small></div></article></div>
+      <div class="col-6 col-md"><article class="poster"><img src="images/documentary-chefs-table.jpg" alt="Chef's Table"><div class="poster-info"><strong>Chef's Table</strong><small>Food · Documentary</small></div></article></div>
+    </div>
+  </section>
+</main>
+
+  <section>
+    <div class="inner-container">
+        <div class="inner-title">
+          <h1>Enjoy on your TV.</h1>
+        </div>
+        <div class="inner-text">
+          <p>
+            Watch on Smart TVs, Playstation, Xbox, Chromecast, Apple TV,
+            Blu-ray players, and more.
+          </p>
+        </div>
+      </div>
+  </section>
+<!-- faq list -->
+  <section class="faq">
+    <div class="inner-container">
+      <div class="inner-title">
+        <h1>Frequently Asked Questions</h1>
+      </div>
+
+      <div class="accordion streamflix-accordion" id="faqAccordion">
+
+    <div class="accordion-item">
+        <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button"
+                data-bs-toggle="collapse" data-bs-target="#faqOne">
+                What is StreamFlix?
+            </button>
+        </h2>
+        <div id="faqOne" class="accordion-collapse collapse"
+            data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+                StreamFlix is a streaming platform concept that offers
+                movies, TV shows, documentaries and more in one place.
+            </div>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button"
+                data-bs-toggle="collapse" data-bs-target="#faqTwo">
+                How much does StreamFlix cost?
+            </button>
+        </h2>
+        <div id="faqTwo" class="accordion-collapse collapse"
+            data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+                Explore our streaming experience with flexible plans
+                and entertainment options for everyone.
+            </div>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button"
+                data-bs-toggle="collapse" data-bs-target="#faqThree">
+                Where can I watch?
+            </button>
+        </h2>
+        <div id="faqThree" class="accordion-collapse collapse"
+            data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+                Watch on your Smart TV, smartphone, tablet, laptop
+                and other supported streaming devices.
+            </div>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button"
+                data-bs-toggle="collapse" data-bs-target="#faqFour">
+                How do I cancel?
+            </button>
+        </h2>
+        <div id="faqFour" class="accordion-collapse collapse"
+            data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+                You can manage or cancel your subscription through
+                your account settings.
+            </div>
+        </div>
+    </div>
+
+    <div class="accordion-item">
+        <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button"
+                data-bs-toggle="collapse" data-bs-target="#faqFive">
+                What can I watch on StreamFlix?
+            </button>
+        </h2>
+        <div id="faqFive" class="accordion-collapse collapse"
+            data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+                Discover movies, action, drama, science fiction,
+                thrillers, TV shows and documentaries.
+            </div>
+        </div>
+    </div>
+
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="inner-container">
+        <div class="inner-title">
+          <h1>Download your shows to watch offline.</h1>
+        </div>
+        <div class="inner-text">
+          <p>
+            Save your favorites easily and always have something to watch.
+          </p>
+        </div>
+    </div>
+  </section>
+
+<footer class="footer" id="mylist">
+    <div class="footer-container">
+
+        <div class="footer-brand">
+            <h2>StreamFlix</h2>
+            <p>Your next favorite story starts here.</p>
+        </div>
+
+        <div class="footer-links">
+            <div>
+                <h5>Explore</h5>
+                <a href="#">Home</a>
+                <a href="#trending">TV Shows</a>
+                <a href="#popular">Movies</a>
+                <a href="#documentaries">Documentaries</a>
+            </div>
+
+            <div>
+                <h5>Support</h5>
+                <a href="#">Help Center</a>
+                <a href="#">Account</a>
+                <a href="#">Contact Us</a>
+                <a href="#">FAQ</a>
+            </div>
+
+            <div>
+                <h5>Legal</h5>
+                <a href="#">Privacy</a>
+                <a href="#">Terms of Use</a>
+                <a href="#">Cookie Preferences</a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>©MahatiGiri 2026 StreamFlix. All rights reserved.</p>
+        <p>A streaming-platform front-end concept for a developer portfolio. Not affiliated with Netflix.</p>
+    </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
