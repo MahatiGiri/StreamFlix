@@ -37,5 +37,5 @@ StreamFlix/
 2. Open the project folder.
 3. Open `index.html` in your browser.
 
-
+## Author : [MahatiGiri](https://github.com/MahatiGiri)
 ---
